@@ -1,1 +1,1 @@
-# ai-fullstack-assistant
+# aenterprise-ai-chat-demo
